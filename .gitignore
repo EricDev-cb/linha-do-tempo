@@ -1,0 +1,8 @@
+# Arquivos objeto e bibliotecas compiladas
+*.o
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.obsidian
